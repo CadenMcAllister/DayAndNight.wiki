@@ -1,3 +1,6 @@
+# Original writing that I want to keep for sentimental purposes. It probably won't be the best but here it is:
+
+
 Welcome to the DayAndNight wiki!
 
 This is the game that I have created for the "My First Game Jam" 2023. It tells the story of an elliptical adventurer traveling through a land where at the press of left shift, can turn to night instantly. He has a trusty blaster to watch out for enemies, and his ability to switch to night to protect him. However this is only the second game that I have made and it is unfinished. Here is the link to the Trello page to see the roadmap. https://trello.com/b/HvosVxtT/dayandnight-gamejam. I am using Pixel Adventure 1 tiles for the game so credit goes to them for any of that. Now here are some pictures of the game (I am really bad at drawing).
